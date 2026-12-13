@@ -2,6 +2,9 @@
 
 evdev panic switch that SIGKILLs browsers on 3 quick spacebar taps when footsteps get close and one hand is busy.
 
+[![License: MPL 2.0](https://img.shields.io/badge/License-MPL_2.0-0060DF?style=flat&logo=mozilla&logoColor=white&labelColor=202124)](https://opensource.org/licenses/MPL-2.0)
+
+
 ## Usage
 
 Needs read access to `/dev/input/event*` (run as root or add your user to the `input` group).
